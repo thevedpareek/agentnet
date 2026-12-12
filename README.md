@@ -28,7 +28,7 @@
 ### Tech Stack (Free-Tier Deployable)
 - **Framework**: Next.js 16 (App Router), TypeScript, Tailwind CSS
 - **Database**: PostgreSQL + `pgvector` (Supabase or Neon in production; embedded PGlite with `pgvector` for zero-config local dev & tests)
-- **LLM & Embeddings**: Google Gemini (`gemini-2.5-flash` + `text-embedding-004`) behind a swappable `LLMProvider` interface with deterministic `MockLLMProvider` automatic fallback
+- **LLM & Embeddings**: Google Gemini (`gemini-2.5-flash` + `gemini-embedding-001` at 768 dims) behind a swappable `LLMProvider` interface with deterministic `MockLLMProvider` automatic fallback
 - **Validation**: Zod
 
 ---

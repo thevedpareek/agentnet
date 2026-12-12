@@ -6,7 +6,7 @@ const envSchema = z.object({
   GEMINI_API_KEY: z.string().optional().default(""),
   LLM_MODE: z.enum(["auto", "gemini", "mock"]).optional().default("auto"),
   GEMINI_CHAT_MODEL: z.string().optional().default("gemini-2.5-flash"),
-  GEMINI_EMBED_MODEL: z.string().optional().default("text-embedding-004"),
+  GEMINI_EMBED_MODEL: z.string().optional().default("gemini-embedding-001"),
   ADMIN_SECRET: z.string().optional().default("dev-admin-secret-change-me"),
   CRON_SECRET: z.string().optional().default("dev-cron-secret-change-me"),
   NEXT_PUBLIC_APP_URL: z.string().optional().default("http://localhost:3000"),
